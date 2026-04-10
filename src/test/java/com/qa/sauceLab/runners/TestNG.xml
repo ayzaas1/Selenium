@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestNG Demo">
+    <test name="TestNG Demo Test">
+        <groups>
+            <run>
+                <include name="bena"/>
+<!--                <include name="smoke"/>-->
+            </run>
+        </groups>
+        <classes>
+            <class name="com.qa.sauceLab.tests.TestNGDemo"/>
+            <class name="com.qa.sauceLab.tests.Hooks"/>
+        </classes>
+    </test>
+</suite>

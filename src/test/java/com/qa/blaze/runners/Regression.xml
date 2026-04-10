@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Blaze Regression Suite">
+
+    <test name="Blaze Test Cases">
+        <parameter name="username" value="aizadaB9"> </parameter>
+        <parameter name="password" value="password9"> </parameter>
+        <parameter name="signUpMessage" value="Sign up successful."> </parameter>
+        <parameter name="loginMessage" value="  "> </parameter>
+
+        <classes>
+
+            <class name="com.qa.blaze.tests.BlazeSignUpTest"> </class>
+<!--            <class name="com.qa.blaze.tests.BlazeLoginTest"> </class>-->
+            <class name="com.qa.blaze.tests.BlazeProductTest"> </class>
+
+
+        </classes>
+
+
+    </test>
+
+</suite>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SauceLab Regression Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="SauceLab Test Cases(failed)">
+    <classes>
+      <class name="com.qa.sauceLab.tests.SauceLabLoginTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="validateHappyPathLogin"/>
+        </methods>
+      </class> <!-- com.qa.sauceLab.tests.SauceLabLoginTest -->
+    </classes>
+  </test> <!-- SauceLab Test Cases(failed) -->
+</suite> <!-- Failed suite [SauceLab Regression Suite] -->

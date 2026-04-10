@@ -1,0 +1,27 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="SauceLab Regression Suite">
+    <test name="SauceLab Test Cases">
+        <groups>
+            <run>
+                <include name="checkoutTest"> </include>
+                <include name="smoke"> </include>
+            </run>
+        </groups>
+
+        <classes>
+
+            <class name="com.qa.sauceLab.tests.SauceLabTestBase"></class>
+            <!--            <class name="com.qa.sauceLab.tests.Hooks"> </class>-->
+            <class name="com.qa.sauceLab.tests.SauceLabLoginTest">
+                <!--            <class name="com.qa.sauceLab.tests.SauceProductTest"></class>-->
+                <methods>
+                    <include name="validateHappyPathLogin">The method to run</include>
+                </methods>
+            </class>
+        </classes>
+
+
+    </test>
+
+</suite>

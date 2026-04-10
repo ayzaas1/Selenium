@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SmokeFlow">
+    <test name="OnlySmoke">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+
+        </groups>
+
+
+        <classes>
+            <class name="hw.grouping.Hooks"/>
+            <class name="hw.grouping.NotificationTests"/>
+            <class name="hw.grouping.OrderTests"/>
+            <class name="hw.grouping.UserTests"/>
+
+
+        </classes>
+
+
+    </test>
+
+
+</suite>

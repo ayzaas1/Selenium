@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parameter Practice Suite">
+
+    <test name="Logic Test">
+        <parameter name="firstName" value="Ahmet"> </parameter>
+        <parameter name="brand" value="Rolex"> </parameter>
+        <parameter name="color" value="Silver"> </parameter>
+        <parameter name="zipCode" value="54545"> </parameter>
+        <classes>
+
+            <class name="testNGconcept.ParametersLogic"> </class>
+
+        </classes>
+    </test>
+</suite>

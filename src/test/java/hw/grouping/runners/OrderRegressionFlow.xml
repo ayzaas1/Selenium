@@ -1,0 +1,29 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Order Regression Flow">
+    <test name="Order and Regression">
+        <groups>
+            <run>
+                <include name="order"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+
+
+        <classes>
+            <class name="hw.grouping.Hooks"/>
+            <class name="hw.grouping.NotificationTests"/>
+            <class name="hw.grouping.OrderTests">
+                <methods>
+                    <exclude name="cancelOrder"/>
+                </methods>
+            </class>
+            <class name="hw.grouping.UserTests"/>
+
+
+        </classes>
+
+
+    </test>
+
+
+</suite>

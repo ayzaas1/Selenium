@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Demo of parallel browser tetsing" parallel="tests" thread-count="2">
+
+
+
+
+    <test name="Chrome Browser testing">
+        <parameter name="browser" value="chrome"> </parameter>
+        <classes>
+            <class name="testNGconcept.parallelTesting.SearchTests"> </class>
+        </classes>
+    </test>
+
+    <test name="Edge Browser testing">
+        <parameter name="browser" value="edge"> </parameter>
+        <classes>
+            <class name="testNGconcept.parallelTesting.SignUpTests"> </class>
+        </classes>
+    </test>
+
+
+</suite>

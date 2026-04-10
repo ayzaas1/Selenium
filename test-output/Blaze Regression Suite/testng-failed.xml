@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Blaze Regression Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Blaze Test Cases(failed)">
+    <parameter name="loginMessage" value="  "/>
+    <parameter name="password" value="password9"/>
+    <parameter name="signUpMessage" value="Sign up successful."/>
+    <parameter name="username" value="aizadaB9"/>
+    <classes>
+      <class name="com.qa.blaze.tests.BlazeSignUpTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="validateSignUp" invocation-numbers="0"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.blaze.tests.BlazeSignUpTest -->
+      <class name="com.qa.blaze.tests.BlazeProductTest">
+        <methods>
+          <include name="validateProductInformation" invocation-numbers="0 1"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.blaze.tests.BlazeProductTest -->
+    </classes>
+  </test> <!-- Blaze Test Cases(failed) -->
+</suite> <!-- Failed suite [Blaze Regression Suite] -->

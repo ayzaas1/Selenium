@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="User Tests">
+    <test name="All User Tests">
+        <classes>
+            <class name="hw.grouping.Hooks"/>
+            <class name="hw.grouping.UserTests"/>
+        </classes>
+    </test>
+</suite>
